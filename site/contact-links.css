@@ -1,0 +1,5 @@
+.layout-element__component--GridForm form { display: none !important; }
+.gd-contact-links { display: flex; flex-direction: column; gap: 12px; padding: 16px 0; font-size: 18px; }
+.gd-contact-links p { margin: 0; color: inherit; }
+.gd-contact-links a { display: inline-block; padding: 12px 20px; border-radius: 50px; background: #3949ab; color: #fff; text-decoration: none; text-align: center; font-weight: 600; }
+.gd-contact-links a:hover { background: #2c3a8f; }
