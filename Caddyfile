@@ -1,7 +1,7 @@
-# Serves the static copy of graphixanddesign.com on localhost:8081 (Cloudflare Tunnel points here).
+# graphixanddesign.com static copy. Cloudflare Tunnel sends both hostnames to http://localhost:8081.
 :8081 {
 	bind 127.0.0.1
-	root * {$GD_SITE_ROOT:/var/www/GraphixandDesign/site}
+	root * /var/www/graphixanddesign
 	try_files {path} {path}.html {path}/index.html
 	encode gzip
 	file_server
